@@ -1,0 +1,143 @@
+{
+ "_meta": {
+  "version": "venue-overrides-v1",
+  "generated_utc": "2026-08-21",
+  "status": "REVIEWED -- patterns hand-written and tested against the accepted form sets",
+  "why": [
+   "The national venue gate (generate.load_refs) admits a form when evidence=='strong', which",
+   "build_refs sets when the acronym appears as a case-insensitive standalone token AND >=34% of",
+   "the CORE title's content words are present. For a venue whose CORE title has two content",
+   "tokens, 34% is ONE WORD -- so any title containing the ordinary English word 'services',",
+   "'networking' or 'cloud' was graded strong. Measured: 93% of Networking's 1266 accepted forms,",
+   "87% of CLOUD's 463 and 99% of SERVICES' 1318 named a different event. One shipped item",
+   "(count-samovar-services-2015_2024) had gold=38 of which exactly ONE was a real SERVICES paper.",
+   "",
+   "Deposit-weighting does not make one-by-one approval tractable: 1008 of Networking's 1266 forms",
+   "are singletons, so covering 95% of deposits still needs 1167 decisions. The working fix is a",
+   "hand-written canonical NAME PATTERN per affected venue -- the same approach french_venues_v1",
+   "already uses -- applied on top of the existing gate. Venues absent from this file are",
+   "unaffected: measured zero change on the other ~350."
+  ],
+  "how_applied": "generate.load_refs: a venue listed in canonical_patterns keeps ONLY forms matching its pattern; exclude_track_patterns is then applied to EVERY venue unless the form also matches keep_track_patterns. Both are case-insensitive.",
+  "track_policy": {
+   "decided": "2026-08-21",
+   "rule": "Exclude non-archival and short-form companion tracks (extended abstracts, late-breaking work, work-in-progress, adjunct, doctoral consortium, poster/demo sessions, companion volumes). KEEP full-paper companion tracks, notably ACL/EMNLP/NAACL Findings.",
+   "rationale": "The line is archival full paper vs not, which is defensible and settles the previously-undeclared Findings question at the same time. Findings papers are peer-reviewed archival full papers; Extended Abstracts and LBW are not.",
+   "must_be_stated_in_system_prompt": true
+  }
+ },
+ "keep_track_patterns": [
+  "findings of (the )?(acl|emnlp|naacl|eacl|the association)",
+  "\\bfindings\\b.{0,40}(acl|emnlp|naacl|eacl)",
+  "(acl|emnlp|naacl|eacl).{0,40}\\bfindings\\b"
+ ],
+ "exclude_track_patterns": [
+  "extended abstract",
+  "late[\\s\\-]?breaking",
+  "work[\\s\\-]?in[\\s\\-]?progress",
+  "\\badjunct\\b",
+  "doctoral (consortium|symposium|forum|track)",
+  "phd (forum|symposium|track)",
+  "poster session",
+  "demo(nstration)? session",
+  "\\bcompanion\\b",
+  "\\bcompanion volume\\b"
+ ],
+ "canonical_patterns": {
+  "Networking": {
+   "core_title": "IFIP International Conference on Networking",
+   "pattern": "ifip\\s+(tc\\s*\\d+\\s+)?networking|international networking conference|\\(\\s*networking\\b|^networking\\s*['’]?\\d{2,4}\\b|\\bnetworking\\s*\\d{4}\\s*[:\\-–]",
+   "note": "IFIP Networking only. Excludes CCNC, WCNC, ICNSC, ICDCN, MOBIQUITOUS, AINA, VNC, MLN, Healthcom, WiMob, CSNet, GIIS, Medetel and the 'European Networking Event' business fair. The IFIP clause is deliberately tight ('ifip [tc N] networking'): a looser one admitted 'IFIP Wireless and Mobile Networking Conference (WMNC)', 18 deposits."
+  },
+  "CLOUD": {
+   "core_title": "IEEE International Conference on Cloud Computing",
+   "pattern": "ieee\\s+(international\\s+)?conference\\s+on\\s+cloud\\s+computing(?!\\s+(technology|and|,))|\\bieee\\s+cloud\\b|\\(\\s*cloud\\b|^cloud\\s*['’]?\\d{2,4}\\b",
+   "note": "IEEE CLOUD only. The negative lookahead is load-bearing: 'IEEE International Conference on Cloud Computing Technology and Science' is CloudCom, a different conference. Also excludes ESOCC, UCC, IC2E, ICCAC, CLOSER, FiCloud, CloudNet, BDCloud, and 'Master metiers du livre, Saint-Cloud'."
+  },
+  "SERVICES": {
+   "core_title": "IEEE Congress on Services",
+   "pattern": "ieee\\s+(world\\s+)?congress\\s+on\\s+services|\\bieee\\s+services\\b|^services\\s*['’]?\\d{2,4}\\b|\\(\\s*services\\s*\\d{4}\\s*\\)",
+   "note": "IEEE Congress on Services only. Excludes SCC (IEEE Services Computing -- a separate conference), I3E, BRAINS, WONS, MMNS, GECON, I2CS, SCC, TELSIKS, I4CS, MobiSecServ, UBICOMM, SMDS, NSS, and French public-administration events."
+  },
+  "LATIN": {
+   "core_title": "International Symposium on Latin American Theoretical Informatics",
+   "pattern": "latin[\\s\\-]?american\\s+(symposium|conference)\\s+on\\s+theoretical\\s+informatics|symposium\\s+on\\s+latin\\s+american\\s+theoretical\\s+informatics|latin\\s+american\\s+theoretical\\s+informatics|\\(\\s*latin\\b|^latin\\s*['’]?\\d{2,4}\\b|\\blatin\\s*\\d{4}\\b",
+   "note": "Excludes LATS, LASCAS, LAGOS, CILAMCE, LACQUA (Latin American Aquaculture) and every other 'Latin American X' event."
+  },
+  "CLUSTER": {
+   "core_title": "IEEE International Conference on Cluster Computing",
+   "pattern": "ieee\\s+(international\\s+)?(conference|symposium)\\s+on\\s+cluster\\s+computing|\\(\\s*cluster\\b|^cluster\\s*['’]?\\d{2,4}\\b",
+   "note": "Excludes CCGrid ('Cluster, Cloud and Grid Computing'), SASP atomic-cluster physics and PSSRC pharmaceutical solid state."
+  },
+  "Group": {
+   "core_title": "ACM Special Interest Group on Supporting Group Work",
+   "pattern": "supporting\\s+group\\s+work|\\bgroup\\s+work\\b|\\(\\s*group\\s*['’]?\\d{0,4}\\s*\\)|^group\\s*['’]?\\d{2,4}\\b",
+   "note": "Excludes the International Work Group for Palaeoethnobotany, COST Action working groups and BIOSIG."
+  },
+  "USENIX": {
+   "core_title": "Usenix Annual Technical Conference",
+   "pattern": "usenix\\s+annual\\s+technical|usenix\\s+atc|\\(\\s*usenix\\s*atc|\\busenix\\s+technical\\s+conference\\b",
+   "note": "USENIX ATC only. Excludes NSDI, OSDI, FAST, Security and every other conference USENIX organises."
+  },
+  "DNA": {
+   "core_title": "DNA Computing and Molecular Programming",
+   "pattern": "dna\\s+computing(\\s+and\\s+molecular\\s+programming)?|\\(\\s*dna\\s*\\d",
+   "note": "Excludes UPOV biochemical/DNA working groups and molecular-biology events."
+  },
+  "EMAS": {
+   "core_title": "EMAS (merger of DALT, AOSE and PROMAS)",
+   "pattern": "engineering\\s+multi[\\s\\-]?agent\\s+systems",
+   "note": "Full name only. A bare 'EMAS 20xx' clause admitted the European Workshop on Modern Developments and Applications in Microbeam Analysis, which also abbreviates to EMAS."
+  },
+  "Petri Nets": {
+   "core_title": "International Conference on the Application and Theory of Petri Nets",
+   "pattern": "applications?\\s+and\\s+theory\\s+of\\s+petri\\s+nets|international\\s+conference\\s+on\\s+petri\\s+nets|petri\\s+nets\\s+and\\s+(other\\s+models\\s+of\\s+)?concurrency|\\(\\s*petri\\s*nets|\\bicatpn\\b",
+   "note": "'applications?' plural is required: HAL spells it both ways and the singular-only pattern dropped 'Applications and Theory of Petri Nets (ICATPN'13)'."
+  },
+  "ITS": {
+   "core_title": "International Conference on Intelligent Tutoring Systems",
+   "pattern": "intelligent\\s+tutoring\\s+systems|\\(\\s*its\\s*['’]?\\d{2,4}\\s*\\)",
+   "note": "'ITS' also abbreviates Intelligent Transport Systems, Interactive Tabletops and Surfaces, and more."
+  },
+  "IJCNLP": {
+   "core_title": "International Joint Conference on Natural Language Processing",
+   "pattern": "international\\s+joint\\s+conference\\s+on\\s+natural\\s+language\\s+processing|\\bijcnlp\\b",
+   "note": "Joint ACL-IJCNLP editions are kept; they are genuinely the same event."
+  },
+  "ISCA": {
+   "core_title": "ACM International Symposium on Computer Architecture",
+   "pattern": "international\\s+symposium\\s+on\\s+computer\\s+architecture|\\(\\s*isca\\s*['’]?\\d{0,4}\\s*\\)",
+   "note": "ISCA is also the International Speech Communication Association, which sponsors Interspeech."
+  },
+  "ACMMM": {
+   "core_title": "ACM Multimedia",
+   "pattern": "acm\\s+multimedia(?!\\s+systems)|acm\\s+international\\s+conference\\s+on\\s+multimedia(?!\\s+retrieval)|\\(\\s*(acm)?\\s*mm\\s*['’]?\\d{2,4}\\s*\\)",
+   "note": "Excludes MMSys ('ACM Multimedia Systems Conference') and ICMR ('...on Multimedia Retrieval') via negative lookahead; both were leaking in."
+  },
+  "PRICAI": {
+   "core_title": "Pacific Rim International Conference on Artificial Intelligence",
+   "pattern": "pacific\\s+rim\\s+international\\s+conference\\s+on\\s+artificial\\s+intelligence|\\bpricai\\b",
+   "note": "Joint IJCAI-PRICAI editions match both venues; specificity() decides."
+  },
+  "ACIIDS": {
+   "core_title": "Asian Conference on Intelligent Information and Database Systems",
+   "pattern": "intelligent\\s+information\\s+and\\s+database\\s+systems|\\baciids\\b",
+   "note": ""
+  },
+  "PACT": {
+   "core_title": "International Conference on Parallel Architecture and Compilation Techniques",
+   "pattern": "parallel\\s+architectures?\\s+and\\s+compilation|\\bpact\\s*['’]?\\d{2,4}\\b",
+   "note": "PaCT ('Parallel Computing Technologies') is a different conference; a bare '(PaCT)' clause was admitting it."
+  },
+  "EWSN": {
+   "core_title": "International Conference on Embedded Wireless Systems and Networks",
+   "pattern": "embedded\\s+wireless\\s+systems\\s+and\\s+networks|\\bewsn\\b",
+   "note": ""
+  },
+  "MPC": {
+   "core_title": "Mathematics of Program Construction",
+   "pattern": "mathematics\\s+of\\s+program\\s+construction|\\(\\s*mpc\\s*['’]?\\d{0,4}\\s*\\)",
+   "note": "'MPC' also abbreviates Model Predictive Control."
+  }
+ }
+}

@@ -1,0 +1,227 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "hal_search",
+      "description": "Search the HAL index. Returns numFound plus up to 25 document rows. Set rows=0 for a pure count. Set facet_field to get the distinct values of a field under the filter instead of documents -- this is the way to discover which conference-title strings actually occur in a result set, since conferenceTitle_s is exact-match and case-sensitive.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "Solr query. Use '*:*' with fq filters."
+          },
+          "fq": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Solr filter clauses, e.g. [\"submittedDate_tdate:[* TO 2026-08-01T00:00:00Z]\", \"structId_i:(206040 OR 466633)\", \"docType_s:COMM\", \"producedDateY_i:[2015 TO 2024]\"]. FIELD SUFFIXES DECIDE THE MATCH SEMANTICS. `_s` fields are exact-match on the WHOLE value and case-sensitive: title_s:\"federated learning\" returns 0, because no title IS exactly that string. `_t` fields are tokenised and are what free-text and topic search need: title_t, keyword_t, abstract_t, and `text` (all fields). So a topic filter is (title_t:\"federated learning\" OR keyword_t:\"federated learning\"). ALWAYS quote a multi-word value -- unquoted, the parser keeps only the first token on the field and sends the rest elsewhere, which answers a different question without erroring. Note the singular: keyword_s / keyword_t, not keywords_s."
+          },
+          "fl": {
+            "type": "string",
+            "description": "Comma-separated fields to return."
+          },
+          "rows": {
+            "type": "integer",
+            "description": "Rows to return; 0 for a count only."
+          },
+          "sort": {
+            "type": "string",
+            "description": "e.g. 'producedDateY_i desc'"
+          },
+          "facet_field": {
+            "type": "string",
+            "description": "Field to facet on, e.g. 'conferenceTitle_s' or 'labStructId_i'. Returns value/count pairs, not documents."
+          }
+        },
+        "required": [
+          "q"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "hal_enumerate_docids",
+      "description": "Return the COMPLETE set of docids matching a filter, paged safely to exhaustion and cross-checked against numFound. Use this to build your final answer -- the docid list is the answer. Refuses if the filter matches more than 2000 documents; narrow the filter and retry.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "fq": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Solr filter clauses, e.g. [\"submittedDate_tdate:[* TO 2026-08-01T00:00:00Z]\", \"structId_i:(206040 OR 466633)\", \"docType_s:COMM\", \"producedDateY_i:[2015 TO 2024]\"]. FIELD SUFFIXES DECIDE THE MATCH SEMANTICS. `_s` fields are exact-match on the WHOLE value and case-sensitive: title_s:\"federated learning\" returns 0, because no title IS exactly that string. `_t` fields are tokenised and are what free-text and topic search need: title_t, keyword_t, abstract_t, and `text` (all fields). So a topic filter is (title_t:\"federated learning\" OR keyword_t:\"federated learning\"). ALWAYS quote a multi-word value -- unquoted, the parser keeps only the first token on the field and sends the rest elsewhere, which answers a different question without erroring. Note the singular: keyword_s / keyword_t, not keywords_s."
+          }
+        },
+        "required": [
+          "fq"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "hal_ref_structure",
+      "description": "Query HAL's structure referential (a DIFFERENT endpoint from the document search). Use it to resolve a laboratory name or acronym to its structId values. Returns docid (the structId), label_s, acronym_s, valid_s (VALID/OLD/INCOMING), aliasDocid_i and address_s. A laboratory often has SEVERAL non-aliased structIds because institutional mergers issue new ones, and French laboratories share acronyms -- check the address and valid_s before concluding one id covers the whole history.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "Solr query against the referential, e.g. acronym_s:\"LORIA\" or text:\"Laboratoire Lorrain\""
+          }
+        },
+        "required": [
+          "q"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "submit_answer",
+      "description": "Submit your final answer and end the task. The docid list IS the answer; the derived figures must be consistent with it. Call this exactly once, when you are done. If the correct answer is that there are no matching papers, submit an empty docid list and count 0.\nFill the fields the question actually asks for:\n- a simple count -> docids + count\n- a proportion or share -> docids (the numerator set) + numerator + denominator + ratio\n- a comparison of two periods or two laboratories -> docids (both sides together) + n_a + n_b + winner, where winner is the label of the higher side exactly as the question names it",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "docids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Every HAL docid satisfying the question. Empty list if there are none."
+          },
+          "count": {
+            "type": "integer",
+            "description": "For a count question."
+          },
+          "numerator": {
+            "type": "integer",
+            "description": "For a proportion question."
+          },
+          "denominator": {
+            "type": "integer",
+            "description": "For a proportion question."
+          },
+          "ratio": {
+            "type": "number",
+            "description": "numerator / denominator."
+          },
+          "n_a": {
+            "type": "integer",
+            "description": "For a comparison: the first side."
+          },
+          "n_b": {
+            "type": "integer",
+            "description": "For a comparison: the second side."
+          },
+          "winner": {
+            "type": "string",
+            "description": "For a comparison: the label of the higher side."
+          },
+          "note": {
+            "type": "string",
+            "description": "Optional one-line justification."
+          }
+        },
+        "required": [
+          "docids"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "refs_structure_lookup",
+      "description": "Look a laboratory up in the benchmark's authoritative structure registry. Returns its full structId list, official name, city, department and region. This registry DEFINES which laboratories are in scope and which region each is in.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "acronym_or_name": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string",
+            "description": "Optional disambiguator; French labs share acronyms."
+          }
+        },
+        "required": [
+          "acronym_or_name"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "refs_core_rank",
+      "description": "Look a conference up in the authoritative CORE2023 ranking. Returns its rank (A*, A or B), full title and primary Field of Research code. This file DEFINES a venue's rank -- a venue absent from it is simply not covered.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "venue": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "venue"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "refs_list_venues",
+      "description": "List venues in the CORE2023 file, optionally filtered by rank or restricted to artificial-intelligence / machine-learning venues (Field of Research 4602 or 4611).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "rank": {
+            "type": "string",
+            "description": "One of 'A*', 'A', 'B'."
+          },
+          "aiml_only": {
+            "type": "boolean",
+            "description": "Restrict to FoR 4602 or 4611."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "refs_venue_forms",
+      "description": "Return the HAL conference-title strings (surface forms) that the authoritative venue alias file accepts for a venue. HAL stores venue names as free text and conferenceTitle_s is exact-match and case-sensitive, so a venue has many surface forms -- ICASSP alone has hundreds -- and you cannot guess them.\nThis returns the FORMS ONLY. It does not query HAL and it does not return documents: you must build the conferenceTitle_s filter yourself and run it with hal_search or hal_enumerate_docids. The list is paginated; keep requesting pages until has_more is false, and query in batches short enough for the URL limit.\nGive EITHER `venue` for one named venue, OR `rank` for every venue at that CORE2023 rank (add aiml_only to restrict to Field of Research 4602/4611).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "venue": {
+            "type": "string",
+            "description": "Venue key, e.g. 'ICASSP', 'NeurIPS'."
+          },
+          "rank": {
+            "type": "string",
+            "description": "A CORE2023 rank, or several: 'A*', 'A', 'B', or 'A*,A'."
+          },
+          "aiml_only": {
+            "type": "boolean",
+            "description": "Restrict to FoR 4602 or 4611."
+          },
+          "page": {
+            "type": "integer",
+            "description": "0-based page index. Default 0."
+          }
+        }
+      }
+    }
+  }
+]

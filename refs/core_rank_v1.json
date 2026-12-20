@@ -1,0 +1,3265 @@
+{
+  "_meta": {
+    "version": "v1",
+    "ref_id": "core2023",
+    "edition": "CORE2023",
+    "source_url": "https://portal.core.edu.au/conf-ranks/?search=&by=all&source=CORE2023&sort=atitle&do=Export",
+    "retrieved": "2026-08-13",
+    "raw_file": "core2023_raw.csv",
+    "raw_sha256": "b5fd8c478d27282537642e35894cf720888cf7b32c1122b5a182bfdf0b8dcdcf",
+    "n_entries_total": 956,
+    "n_a_star": 60,
+    "n_a": 117,
+    "rank_histogram": {
+      "C": 362,
+      "B": 220,
+      "A": 117,
+      "A*": 60,
+      "National: USA": 32,
+      "Australasian C": 19,
+      "Unranked": 16,
+      "TBR": 15,
+      "National: India": 10,
+      "National: China": 9,
+      "Journal Published": 8,
+      "Australasian B": 6,
+      "National: Spain": 5,
+      "National: Poland": 5,
+      "Multiconference": 4,
+      "National": 4,
+      "journal published": 3,
+      "National: Italy": 3,
+      "National:India": 3,
+      "National: Romania": 3,
+      "National: France": 2,
+      "National: Germany": 2,
+      "Regional": 2,
+      "National: Russia": 2,
+      "Journal published": 2,
+      "National:China": 2,
+      "National(Spain)": 2,
+      "National: Japan": 2,
+      "National: UK": 2,
+      "unranked": 1,
+      "National/Regional": 1,
+      "Multi-conference": 1,
+      "National: Croatia": 1,
+      "National:Germany": 1,
+      "National: Ukraine": 1,
+      "National:USA": 1,
+      "National:Slovakia": 1,
+      "unranked: not primarily CS": 1,
+      "Regional - Baltic": 1,
+      "National: Tunisia": 1,
+      "National: Bulgaria": 1,
+      "National: Pakistan": 1,
+      "National: Vietnam": 1,
+      "National: Korea": 1,
+      "National:Poland": 1,
+      "National: bulgaria": 1,
+      "National: Malaysia": 1,
+      "National:Morocco": 1,
+      "National: Czecholslovakia": 1,
+      "National: Iran": 1,
+      "National: ireland": 1,
+      "National Russia": 1,
+      "National: slovakia": 1,
+      "National: serbia": 1,
+      "National: romania": 1,
+      "National: S. Korea": 1,
+      "National: korea": 1,
+      "National: japan": 1,
+      "Regional:Scandinavia": 1,
+      "National: Portugal": 1,
+      "National: Czech": 1,
+      "Regional: Austria, Germany, Netherlands": 1,
+      "National:Israel": 1
+    },
+    "completeness_check": "The CORE2023 portal page states 'A* - 7.65% of 784 ranked venues, A - 14.92%, B - 28.06%, Australasian B - 0.77%, C - 46.17%, Australasian C - 2.42%, Other - 172 total' and 'Showing results 1 - 50 of 956'. The percentages reproduce this file's counts exactly (0.0765*784=60 A*, 0.1492*784=117 A, 784 ranked + 172 other = 956), so the export is COMPLETE, not truncated. Independently cross-checked by scraping all pages of the HTML pager: 956 unique rows, same figures.",
+    "aiml_for_codes": [
+      "4602",
+      "4611"
+    ],
+    "aiml_definition": "'Top AI/ML/NLP conference' means rank A/A* AND primary Field-of-Research in 4602, 4611 (ANZSRC 2020: 4602 Artificial Intelligence, 4611 Machine Learning). ANZSRC has no separate NLP code -- ACL, EMNLP, EACL, NAACL and Interspeech all sit under 4602 -- so this subset is the file-defined answer to 'top AI/ML/NLP venue' and the agent is never asked to judge which field a venue is in. Use is_aiml on each entry.",
+    "definition": "'Top conference' in halbench means CORE2023 rank A or A*. This file IS that definition and is shipped to the agent, so the agent is never asked to guess the operator's intent.",
+    "caveat": "CORE2023 re-ranked only 956 venues. A venue absent here is NOT thereby non-top; it may only be ranked in an earlier edition. Any item asking 'top venues' must therefore be scoped to venues present in THIS file, and the oracle must use this file's membership, not a general notion of prestige."
+  },
+  "ranked": [
+    {
+      "acronym": "AAAI",
+      "title": "National Conference of the American Association for Artificial Intelligence",
+      "rank": "A*",
+      "core_id": "1629",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "AAMAS",
+      "title": "International Joint Conference on Autonomous Agents and Multiagent Systems (previously the International Conference on Multiagent Systems, ICMAS, changed in 2000)",
+      "rank": "A*",
+      "core_id": "922",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ACL",
+      "title": "Association for Computational Linguistics",
+      "rank": "A*",
+      "core_id": "196",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ACMMM",
+      "title": "ACM Multimedia",
+      "rank": "A*",
+      "core_id": "37",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ASE",
+      "title": "Automated Software Engineering Conference",
+      "rank": "A*",
+      "core_id": "279",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ASPLOS",
+      "title": "Architectural Support for Programming Languages and Operating Systems",
+      "rank": "A*",
+      "core_id": "147",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CAV",
+      "title": "Computer Aided Verification",
+      "rank": "A*",
+      "core_id": "331",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CCS",
+      "title": "ACM Conference on Computer and Communications Security",
+      "rank": "A*",
+      "core_id": "12",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CHI",
+      "title": "International Conference on Human Factors in Computing Systems",
+      "rank": "A*",
+      "core_id": "1053",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "COLT",
+      "title": "Conference on Learning Theory",
+      "rank": "A*",
+      "core_id": "124",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "CRYPTO",
+      "title": "Advances in Cryptology",
+      "rank": "A*",
+      "core_id": "94",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CVPR",
+      "title": "IEEE Conference on Computer Vision and Pattern Recognition",
+      "rank": "A*",
+      "core_id": "604",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EC",
+      "title": "ACM Conference on Economics and Computation",
+      "rank": "A*",
+      "core_id": "14",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ECCV",
+      "title": "European Conference on Computer Vision",
+      "rank": "A*",
+      "core_id": "479",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EMNLP",
+      "title": "Empirical Methods in Natural Language Processing",
+      "rank": "A*",
+      "core_id": "448",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "EuroCrypt",
+      "title": "International Conference on the Theory and Application of Cryptographic Techniques",
+      "rank": "A*",
+      "core_id": "1242",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FOCS",
+      "title": "IEEE Symposium on Foundations of Computer Science",
+      "rank": "A*",
+      "core_id": "745",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FSE",
+      "title": "ACM International Conference on the Foundations of Software Engineering (was ESEC/FSE, changed 2024; duplicate previously listed as ESEC, removed from DB)",
+      "rank": "A*",
+      "core_id": "52",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "HPCA",
+      "title": "International Symposium on High Performance Computer Architecture",
+      "rank": "A*",
+      "core_id": "1386",
+      "primary_for": "CSE",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICAPS",
+      "title": "International Conference on Automated Planning and Scheduling",
+      "rank": "A*",
+      "core_id": "919",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICCV",
+      "title": "IEEE International Conference on Computer Vision",
+      "rank": "A*",
+      "core_id": "638",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICDE",
+      "title": "International Conference on Data Engineering",
+      "rank": "A*",
+      "core_id": "986",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICDM",
+      "title": "IEEE International Conference on Data Mining",
+      "rank": "A*",
+      "core_id": "642",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICLR",
+      "title": "International Conference on Learning Representations",
+      "rank": "A*",
+      "core_id": "2273",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICML",
+      "title": "International Conference on Machine Learning",
+      "rank": "A*",
+      "core_id": "1121",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICRA",
+      "title": "IEEE International Conference on Robotics and Automation",
+      "rank": "A*",
+      "core_id": "2051",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICSE",
+      "title": "International Conference on Software Engineering",
+      "rank": "A*",
+      "core_id": "1209",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IJCAI",
+      "title": "International Joint Conference on Artificial Intelligence",
+      "rank": "A*",
+      "core_id": "1313",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "INFOCOM",
+      "title": "IEEE International Conference on Computer Communications",
+      "rank": "A*",
+      "core_id": "2074",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IPSN",
+      "title": "Information Processing in Sensor Networks",
+      "rank": "A*",
+      "core_id": "823",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISCA",
+      "title": "ACM International Symposium on Computer Architecture",
+      "rank": "A*",
+      "core_id": "32",
+      "primary_for": "CSE",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISMAR",
+      "title": "IEEE/ACM International Symposium on Mixed and Augmented Reality",
+      "rank": "A*",
+      "core_id": "785",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "KDD",
+      "title": "ACM International Conference on Knowledge Discovery and Data Mining",
+      "rank": "A*",
+      "core_id": "26",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "KR",
+      "title": "International Conference on the Principles of Knowledge Representation and Reasoning",
+      "rank": "A*",
+      "core_id": "1239",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "LICS",
+      "title": "IEEE Symposium on Logic in Computer Science",
+      "rank": "A*",
+      "core_id": "748",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MOBICOM",
+      "title": "ACM International Conference on Mobile Computing and Networking",
+      "rank": "A*",
+      "core_id": "27",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NDSS",
+      "title": "Usenix Network and Distributed System Security Symposium",
+      "rank": "A*",
+      "core_id": "1840",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NeurIPS",
+      "title": "Advances in Neural Information Processing Systems (was NIPS)",
+      "rank": "A*",
+      "core_id": "98",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "OSDI",
+      "title": "Usenix Symposium on Operating Systems Design and Implementation",
+      "rank": "A*",
+      "core_id": "1842",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PERCOM",
+      "title": "IEEE International Conference on Pervasive Computing and Communications",
+      "rank": "A*",
+      "core_id": "669",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PLDI",
+      "title": "ACM-SIGPLAN Conference on Programming Language Design and Implementation",
+      "rank": "A*",
+      "core_id": "84",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PODC",
+      "title": "ACM Symposium on Principles of Distributed Computing",
+      "rank": "A*",
+      "core_id": "63",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PODS",
+      "title": "ACM SIGMOD-SIGACT-SIGART Conference on Principles of Database Systems",
+      "rank": "A*",
+      "core_id": "46",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "POPL",
+      "title": "ACM-SIGACT Symposium on Principles of Programming Languages",
+      "rank": "A*",
+      "core_id": "82",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RTSS",
+      "title": "Real Time Systems Symposium",
+      "rank": "A*",
+      "core_id": "1701",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SENSYS",
+      "title": "ACM Conference on Embedded Networked Sensor Systems",
+      "rank": "A*",
+      "core_id": "15",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGCOMM",
+      "title": "ACM Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+      "rank": "A*",
+      "core_id": "11",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGGRAPH",
+      "title": "ACM SIG International Conference on Computer Graphics and Interactive Techniques",
+      "rank": "A*",
+      "core_id": "38",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGIR",
+      "title": "ACM International Conference on Research and Development in Information Retrieval",
+      "rank": "A*",
+      "core_id": "29",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGMETRICS",
+      "title": "Measurement and Modeling of Computer Systems",
+      "rank": "A*",
+      "core_id": "39",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGMOD",
+      "title": "ACM Special Interest Group on Management of Data Conference",
+      "rank": "A*",
+      "core_id": "56",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SODA",
+      "title": "ACM/SIAM Symposium on Discrete Algorithms",
+      "rank": "A*",
+      "core_id": "80",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SOSP",
+      "title": "ACM SIGOPS Symposium on Operating Systems Principles",
+      "rank": "A*",
+      "core_id": "48",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SP",
+      "title": "IEEE Symposium on Security and Privacy",
+      "rank": "A*",
+      "core_id": "750",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "STOC",
+      "title": "ACM Symposium on Theory of Computing",
+      "rank": "A*",
+      "core_id": "65",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "UIST",
+      "title": "ACM Symposium on User Interface Software and Technology",
+      "rank": "A*",
+      "core_id": "66",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "USENIX-Security",
+      "title": "Usenix Security Symposium",
+      "rank": "A*",
+      "core_id": "1841",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VLDB",
+      "title": "International Conference on Very Large Databases",
+      "rank": "A*",
+      "core_id": "1261",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VR",
+      "title": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+      "rank": "A*",
+      "core_id": "758",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WWW",
+      "title": "International World Wide Web Conference",
+      "rank": "A*",
+      "core_id": "1548",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ACSAC",
+      "title": "Annual Computer Security Applications Conference",
+      "rank": "A",
+      "core_id": "117",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AIED",
+      "title": "International Conference on Artificial Intelligence in Education",
+      "rank": "A",
+      "core_id": "1961",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AISTATS",
+      "title": "International Conference on Artificial Intelligence and Statistics",
+      "rank": "A",
+      "core_id": "913",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ALENEX",
+      "title": "Workshop on Algorithm Engineering and Experiments",
+      "rank": "A",
+      "core_id": "1870",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "APPROX/RANDOM",
+      "title": "International Workshop on Approximation Algorithms for Combinatorial Optimization Problems and International Conference on Randomization and Computation",
+      "rank": "A",
+      "core_id": "1451",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ASIACRYPT",
+      "title": "International Conference on the Theory and Application of Cryptology and Information Security",
+      "rank": "A",
+      "core_id": "1243",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ASSETS",
+      "title": "International ACM SIGACCESS Conference on Computers and Accessibility",
+      "rank": "A",
+      "core_id": "2258",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AsiaCCS",
+      "title": "Asia Conference on Information, Computer and Communications Security",
+      "rank": "A",
+      "core_id": "61",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "BMVC",
+      "title": "British Machine Vision Conference",
+      "rank": "A",
+      "core_id": "296",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "BPM",
+      "title": "International Conference in Business Process Management",
+      "rank": "A",
+      "core_id": "878",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CADE",
+      "title": "International Conference on Automated Deduction",
+      "rank": "A",
+      "core_id": "918",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "CCC",
+      "title": "IEEE Conference on Computational Complexity",
+      "rank": "A",
+      "core_id": "602",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CGO",
+      "title": "International Symposium on Code Generation and Optimization",
+      "rank": "A",
+      "core_id": "1362",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CHES",
+      "title": "Workshop on Cryptographic Hardware and Embedded Systems",
+      "rank": "A",
+      "core_id": "1894",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CIDR",
+      "title": "Conference on Innovative Data Systems Research",
+      "rank": "A",
+      "core_id": "369",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CIKM",
+      "title": "ACM International Conference on Information and Knowledge Management",
+      "rank": "A",
+      "core_id": "25",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CONCUR",
+      "title": "International Conference on Concurrency Theory",
+      "rank": "A",
+      "core_id": "973",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CP",
+      "title": "International Conference on Principles and Practice of Constraint Programming",
+      "rank": "A",
+      "core_id": "1175",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "CSCW",
+      "title": "ACM Conference on Computer Supported Cooperative Work",
+      "rank": "A",
+      "core_id": "13",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CSF",
+      "title": "IEEE Computer Security Foundations Symposium (was CSFW)",
+      "rank": "A",
+      "core_id": "599",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CaiSE",
+      "title": "International Conference on Advanced Information Systems Engineering",
+      "rank": "A",
+      "core_id": "891",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CoNEXT",
+      "title": "ACM International Conference on Emerging Networking Experiments and Technologies",
+      "rank": "A",
+      "core_id": "24",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DIS",
+      "title": "Designing Interactive Systems",
+      "rank": "A",
+      "core_id": "422",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DISC",
+      "title": "International Symposium on Distributed Computing (was WDAG)",
+      "rank": "A",
+      "core_id": "1374",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DSN",
+      "title": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+      "rank": "A",
+      "core_id": "787",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EACL",
+      "title": "European Association for Computational Linguistics",
+      "rank": "A",
+      "core_id": "468",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "EASE",
+      "title": "International Conference on Evaluation and Assessment in Software Engineering",
+      "rank": "A",
+      "core_id": "1022",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ECAI",
+      "title": "European Conference on Artificial Intelligence",
+      "rank": "A",
+      "core_id": "473",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ECIR",
+      "title": "European Conference on Information Retrieval",
+      "rank": "A",
+      "core_id": "483",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ECML PKDD",
+      "title": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Database (PKDD and ECML combined from 2008)",
+      "rank": "A",
+      "core_id": "491",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ECOOP",
+      "title": "European Conference on Object-Oriented Programming",
+      "rank": "A",
+      "core_id": "488",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ECSA",
+      "title": "European Conference on Software Architecture",
+      "rank": "A",
+      "core_id": "2165",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EDBT",
+      "title": "Extending Database Technology",
+      "rank": "A",
+      "core_id": "528",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ER",
+      "title": "International Conference on Conceptual Modelling",
+      "rank": "A",
+      "core_id": "971",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ESA",
+      "title": "European Symposium on Algorithms",
+      "rank": "A",
+      "core_id": "511",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ESEM",
+      "title": "International Symposium on Empirical Software Engineering and Measurement",
+      "rank": "A",
+      "core_id": "1376",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ESOP",
+      "title": "European Symposium on Programming",
+      "rank": "A",
+      "core_id": "514",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ESORICS",
+      "title": "European Symposium On Research In Computer Security",
+      "rank": "A",
+      "core_id": "515",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EuroS&P",
+      "title": "IEEE European Symposium on Security and Privacy",
+      "rank": "A",
+      "core_id": "2185",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EuroSys",
+      "title": "Eurosys Conference",
+      "rank": "A",
+      "core_id": "525",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FAST",
+      "title": "Conference on File and Storage Technologies",
+      "rank": "A",
+      "core_id": "1839",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FC",
+      "title": "Financial Cryptography and Data Security Conference",
+      "rank": "A",
+      "core_id": "533",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FM",
+      "title": "International Symposium on Formal Methods (was Formal Methods Europe FME)",
+      "rank": "A",
+      "core_id": "540",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FOGA",
+      "title": "Foundations of Genetic Algorithms",
+      "rank": "A",
+      "core_id": "546",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "FOSSACS",
+      "title": "Foundations of Software Science and Computational Structures",
+      "rank": "A",
+      "core_id": "547",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "GD",
+      "title": "Graph Drawing",
+      "rank": "A",
+      "core_id": "572",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "GECCO",
+      "title": "Genetic and Evolutionary Computations",
+      "rank": "A",
+      "core_id": "556",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "HPDC",
+      "title": "ACM International Symposium on High Performance Distributed Computing",
+      "rank": "A",
+      "core_id": "33",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "HRI",
+      "title": "ACM/IEEE International Conference on Human-Robot Interaction",
+      "rank": "A",
+      "core_id": "2310",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "HotOS",
+      "title": "USENIX Workshop on Hot Topics in Operating Systems",
+      "rank": "A",
+      "core_id": "1845",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICALP",
+      "title": "International Colloquium on Automata Languages and Programming",
+      "rank": "A",
+      "core_id": "864",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICCAD",
+      "title": "IEEE/ACM International Conference on Computer-Aided Design",
+      "rank": "A",
+      "core_id": "783",
+      "primary_for": "CSE",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICDAR",
+      "title": "IEEE International Conference on Document Analysis and Recognition",
+      "rank": "A",
+      "core_id": "2047",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICDCS",
+      "title": "International Conference on Distributed Computing Systems",
+      "rank": "A",
+      "core_id": "1002",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICDT",
+      "title": "International Conference on Database Theory",
+      "rank": "A",
+      "core_id": "989",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICER",
+      "title": "International Computing Education Research Workshop",
+      "rank": "A",
+      "core_id": "872",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICFP",
+      "title": "International Conference on Functional Programming",
+      "rank": "A",
+      "core_id": "1037",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICLP",
+      "title": "International Conference on Logic Programming",
+      "rank": "A",
+      "core_id": "1119",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICME",
+      "title": "IEEE International Conference on Multimedia and Expo",
+      "rank": "A",
+      "core_id": "664",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICPC",
+      "title": "IEEE International Conference on Program Comprehension (previously IWPC, changed in 2006)",
+      "rank": "A",
+      "core_id": "1181",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICS",
+      "title": "ACM International Conference on Supercomputing",
+      "rank": "A",
+      "core_id": "30",
+      "primary_for": "CSE",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICSA",
+      "title": "International Conference on Software Architecture (was previously WICSA)",
+      "rank": "A",
+      "core_id": "791",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICSME",
+      "title": "IEEE International Conference on Software Maintenance and Evolution (prior to 2014 was ICSM, IEEE International Conference on Software Maintenance)",
+      "rank": "A",
+      "core_id": "676",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICSOC",
+      "title": "International Conference on Service Oriented Computing",
+      "rank": "A",
+      "core_id": "1204",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICST",
+      "title": "International Conference on Software Testing, Verification and Validation",
+      "rank": "A",
+      "core_id": "1221",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICWS",
+      "title": "IEEE International Conference on Web Services",
+      "rank": "A",
+      "core_id": "678",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICWSM",
+      "title": "International Conference on Web and Social Media",
+      "rank": "A",
+      "core_id": "2169",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IEEE VIS",
+      "title": "IEEE Visualization",
+      "rank": "A",
+      "core_id": "759",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IJCAR",
+      "title": "International Joint Conference on Automated Reasoning",
+      "rank": "A",
+      "core_id": "1314",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "IMC",
+      "title": "Internet Measurement Conference",
+      "rank": "A",
+      "core_id": "1551",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IPCO",
+      "title": "Conference on Integer Programming and Combinatorial Optimization",
+      "rank": "A",
+      "core_id": "370",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IPDPS",
+      "title": "IEEE International Parallel and Distributed Processing Symposium (was IPPS and SPDP)",
+      "rank": "A",
+      "core_id": "688",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IROS",
+      "title": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+      "rank": "A",
+      "core_id": "792",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ISAAC",
+      "title": "International Symposium on Algorithms and Computation",
+      "rank": "A",
+      "core_id": "1349",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISSAC",
+      "title": "International Symposium on Symbolic and Algebraic Computation",
+      "rank": "A",
+      "core_id": "1420",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISSRE",
+      "title": "International Symposium on Software Reliability Engineering",
+      "rank": "A",
+      "core_id": "1411",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISSTA",
+      "title": "International Symposium on Software Testing and Analysis",
+      "rank": "A",
+      "core_id": "1412",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISWC",
+      "title": "International Semantic Web Conference",
+      "rank": "A",
+      "core_id": "1338",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ITCS",
+      "title": "Innovations in Theoretical Computer Science",
+      "rank": "A",
+      "core_id": "2176",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ITP",
+      "title": "Conference on Interactive Theorem Proving (previously TPHOLs, changed in 2009)",
+      "rank": "A",
+      "core_id": "1245",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IUI",
+      "title": "International Conference on Intelligent User Interfaces",
+      "rank": "A",
+      "core_id": "1101",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "Interspeech",
+      "title": "Interspeech (combined EuroSpeech and ICSLP in 2000)",
+      "rank": "A",
+      "core_id": "494",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "JELIA",
+      "title": "Logics in Artificial Intelligence, European Conference",
+      "rank": "A",
+      "core_id": "1598",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "LAK",
+      "title": "International Conference on Learning Analytics and Knowledge",
+      "rank": "A",
+      "core_id": "2268",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MFCS",
+      "title": "International Symposium on Mathematical Foundations of Computer Science",
+      "rank": "A",
+      "core_id": "1398",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MICCAI",
+      "title": "Medical Image Computing and Computer-Assisted Intervention",
+      "rank": "A",
+      "core_id": "1607",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MOBIHOC",
+      "title": "ACM Symposium on Mobile Ad Hoc Networking and Computing",
+      "rank": "A",
+      "core_id": "58",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MODELS",
+      "title": "International Conference on Model Driven Engineering Languages and Systems (Previously UML, changed in 2005)",
+      "rank": "A",
+      "core_id": "1244",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MSR",
+      "title": "IEEE International Working Conference on Mining Software Repositories",
+      "rank": "A",
+      "core_id": "711",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MSWIM",
+      "title": "ACM/IEEE International Conference on Modelling, Analysis and Simulation of Wireless and Mobile Systems",
+      "rank": "A",
+      "core_id": "76",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "Middleware",
+      "title": "ACM/IFIP/USENIX International Middleware Conference",
+      "rank": "A",
+      "core_id": "79",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "Mobisys",
+      "title": "ACM SIGMOBILE International Conference on Mobile Systems, Applications and Services",
+      "rank": "A",
+      "core_id": "45",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NAACL",
+      "title": "North American Association for Computational Linguistics",
+      "rank": "A",
+      "core_id": "1648",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "OOPSLA",
+      "title": "ACM Conference on Object Oriented Programming Systems Languages and Applications",
+      "rank": "A",
+      "core_id": "18",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PETS",
+      "title": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)",
+      "rank": "A",
+      "core_id": "1442",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PPSN",
+      "title": "Parallel Problem Solving from Nature",
+      "rank": "A",
+      "core_id": "1676",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "RAID",
+      "title": "The International Symposium on Research in Attacks, Intrusions and Defenses (was International Symposium on Recent Advances in Intrusion Detection)",
+      "rank": "A",
+      "core_id": "1408",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RE",
+      "title": "IEEE International Requirements Engineering Conference",
+      "rank": "A",
+      "core_id": "690",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RTAS",
+      "title": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+      "rank": "A",
+      "core_id": "725",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RecSys",
+      "title": "ACM International Conference on Recommender Systems",
+      "rank": "A",
+      "core_id": "28",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SANER",
+      "title": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+      "rank": "A",
+      "core_id": "2280",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SAT",
+      "title": "International Conference on Theory and Applications of Satisfiability Testing",
+      "rank": "A",
+      "core_id": "1250",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "SC",
+      "title": "International Conference for High Performance Computing, Networking, Storage and Analysis (was Supercomputing Conference)",
+      "rank": "A",
+      "core_id": "77",
+      "primary_for": "CSE",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SDM",
+      "title": "SIAM International Conference on Data Mining",
+      "rank": "A",
+      "core_id": "1727",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SEAMS",
+      "title": "International Symposium on Software Engineering for Adaptive and Self-Managing Systems",
+      "rank": "A",
+      "core_id": "2281",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGCSE",
+      "title": "ACM Special Interest Group on Computer Science Education Conference",
+      "rank": "A",
+      "core_id": "55",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGSPATIAL",
+      "title": "ACM International Conference on Advances in Geographic Information Systems",
+      "rank": "A",
+      "core_id": "22",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "STACS",
+      "title": "International Symposium on Theoretical Aspects of Computer Science",
+      "rank": "A",
+      "core_id": "1426",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SoCG",
+      "title": "International Symposium on Computational Geometry",
+      "rank": "A",
+      "core_id": "60",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TACAS",
+      "title": "Tools and Algorithms for Construction and Analysis of Systems",
+      "rank": "A",
+      "core_id": "1818",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TARK",
+      "title": "Theoretical Aspects of Rationality and Knowledge",
+      "rank": "A",
+      "core_id": "1814",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TCC",
+      "title": "Theory of Cryptography Conference",
+      "rank": "A",
+      "core_id": "1815",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "UAI",
+      "title": "Conference in Uncertainty in Artificial Intelligence",
+      "rank": "A",
+      "core_id": "346",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "USENIX",
+      "title": "Usenix Annual Technical Conference",
+      "rank": "A",
+      "core_id": "1838",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VRST",
+      "title": "ACM Virtual Reality Software and Technology",
+      "rank": "A",
+      "core_id": "67",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WACV",
+      "title": "IEEE Workshop on Applications of Computer Vision",
+      "rank": "A",
+      "core_id": "763",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WSDM",
+      "title": "ACM International Conference on Web Search and Data Mining",
+      "rank": "A",
+      "core_id": "31",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ACCV",
+      "title": "Asian Conference on Computer Vision",
+      "rank": "B",
+      "core_id": "167",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ACIIDS",
+      "title": "Asian Conference on Intelligent Information and Database Systems",
+      "rank": "B",
+      "core_id": "2188",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ACIVS",
+      "title": "Advanced Concepts for Intelligent Vision Systems",
+      "rank": "B",
+      "core_id": "89",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ACM_WiSec",
+      "title": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+      "rank": "B",
+      "core_id": "2313",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ACNS",
+      "title": "International Conference on Applied Cryptography and Network Security",
+      "rank": "B",
+      "core_id": "907",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AIME",
+      "title": "International Conference on Artificial Intelligence in Medicine",
+      "rank": "B",
+      "core_id": "151",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AINA",
+      "title": "International Conference on Advanced Information Networking and Applications (was ICOIN)",
+      "rank": "B",
+      "core_id": "890",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ALT",
+      "title": "Algorithmic Learning Theory",
+      "rank": "B",
+      "core_id": "106",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "APBC",
+      "title": "Asia-Pacific Bioinformatics Conference",
+      "rank": "B",
+      "core_id": "175",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "APLAS",
+      "title": "ASIAN Symposium on Programming Languages and Systems",
+      "rank": "B",
+      "core_id": "171",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ARES",
+      "title": "International Conference on Availability, Reliability and Security",
+      "rank": "B",
+      "core_id": "923",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ASONAM",
+      "title": "IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining",
+      "rank": "B",
+      "core_id": "2311",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ATVA",
+      "title": "International Symposium on Automated Technology for Verification and Analysis",
+      "rank": "B",
+      "core_id": "1357",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AVI",
+      "title": "Advanced Visual Interfaces",
+      "rank": "B",
+      "core_id": "93",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AVSS",
+      "title": "IEEE International Conference on Advanced Video and Signal Based Surveillance",
+      "rank": "B",
+      "core_id": "92",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "AiML",
+      "title": "Advances in Modal Logic",
+      "rank": "B",
+      "core_id": "97",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "BigData",
+      "title": "IEEE International Conference on Big Data",
+      "rank": "B",
+      "core_id": "2274",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CALCO",
+      "title": "Conference on Algebra and Coalgebra in Computer Science",
+      "rank": "B",
+      "core_id": "2291",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CANS",
+      "title": "International Conference on Cryptology and Network Security",
+      "rank": "B",
+      "core_id": "982",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CASC",
+      "title": "Computer Algebra in Scientific Computing",
+      "rank": "B",
+      "core_id": "2289",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CC",
+      "title": "International Conference on Compiler Construction",
+      "rank": "B",
+      "core_id": "936",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CCGRID",
+      "title": "IEEE International Symposium on Cluster, Cloud and Grid Computing",
+      "rank": "B",
+      "core_id": "695",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CEC",
+      "title": "IEEE Congress on Evolutionary Computation",
+      "rank": "B",
+      "core_id": "2061",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "CLOUD",
+      "title": "IEEE International Conference on Cloud Computing",
+      "rank": "B",
+      "core_id": "631",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CLUSTER",
+      "title": "IEEE International Conference on Cluster Computing",
+      "rank": "B",
+      "core_id": "632",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CNSM",
+      "title": "International Conference on Network and Service Management (amalgamation of DSOM and related workshops from 2010)",
+      "rank": "B",
+      "core_id": "813",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "COLING",
+      "title": "International Conference on Computational Linguistics",
+      "rank": "B",
+      "core_id": "949",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "COMPSAC",
+      "title": "International Computer Software and Applications Conference",
+      "rank": "B",
+      "core_id": "871",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CPAIOR",
+      "title": "International Conference on Integration of Artificial Intelligence and Operations Research Techniques in Constraint Programming for Combinatorial Optimization Problems",
+      "rank": "B",
+      "core_id": "1090",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "CPM",
+      "title": "Combinatorial Pattern Matching",
+      "rank": "B",
+      "core_id": "321",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CSEDU",
+      "title": "International Conference on Computer Supported Education",
+      "rank": "B",
+      "core_id": "2261",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CSL",
+      "title": "Annual Conference on Computer Science Logic",
+      "rank": "B",
+      "core_id": "1995",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CT-RSA",
+      "title": "Cryptographers Track at RSA Conference",
+      "rank": "B",
+      "core_id": "1710",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "CoNLL",
+      "title": "Conference on Computational Natural Language Learning",
+      "rank": "B",
+      "core_id": "371",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "CogSci",
+      "title": "Annual Meeting of the Cognitive Science Society",
+      "rank": "B",
+      "core_id": "120",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "CoopIS",
+      "title": "International Conference on Cooperative Information Systems",
+      "rank": "B",
+      "core_id": "979",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DAS",
+      "title": "International Workshop on Document Analysis Systems",
+      "rank": "B",
+      "core_id": "1998",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DASFAA",
+      "title": "International Conference on Database Systems for Advanced Applications",
+      "rank": "B",
+      "core_id": "988",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DATE",
+      "title": "Design, Automation and Test in Europe Conference",
+      "rank": "B",
+      "core_id": "421",
+      "primary_for": "CSE",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DBSEC",
+      "title": "IFIP WG 11.3 Working Conference on Data and Applications Security (also known as DBSEC)",
+      "rank": "B",
+      "core_id": "2067",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DCC",
+      "title": "Data Compression Conference",
+      "rank": "B",
+      "core_id": "408",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DCOSS",
+      "title": "IEEE International Conference on Distributed Computing in Sensor Systems",
+      "rank": "B",
+      "core_id": "644",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DNA",
+      "title": "DNA Computing and Molecular Programming",
+      "rank": "B",
+      "core_id": "1324",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DS",
+      "title": "Discovery Science",
+      "rank": "B",
+      "core_id": "2191",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "DSAA",
+      "title": "IEEE International Conference on Data Science and Advanced Analytics",
+      "rank": "B",
+      "core_id": "2237",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DaWaK",
+      "title": "Data Warehousing and Knowledge Discovery",
+      "rank": "B",
+      "core_id": "410",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "DocEng",
+      "title": "ACM Symposium on Document Engineering",
+      "rank": "B",
+      "core_id": "2003",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EC-TEL",
+      "title": "European Conference on Technology Enhanced Learning",
+      "rank": "B",
+      "core_id": "2262",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ECMFA",
+      "title": "European Conference on Modelling Foundations and Applications",
+      "rank": "B",
+      "core_id": "2287",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ECRTS",
+      "title": "Euromicro Conference on Real-Time Systems",
+      "rank": "B",
+      "core_id": "463",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ECSCW",
+      "title": "European Conference on Computer Supported Cooperative Work",
+      "rank": "B",
+      "core_id": "478",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EDM",
+      "title": "Educational Data Mining",
+      "rank": "B",
+      "core_id": "446",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EDOC",
+      "title": "IEEE International Enterprise Distributed Object Computing Conference",
+      "rank": "B",
+      "core_id": "682",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EKAW",
+      "title": "International Conference on Knowledge Engineering and Knowledge Management",
+      "rank": "B",
+      "core_id": "1110",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EMAS",
+      "title": "EMAS (merger of DALT, AOSE and PROMAS)",
+      "rank": "B",
+      "core_id": "2159",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ENASE",
+      "title": "International Conference on Evaluation of Novel Approaches to Software Engineering",
+      "rank": "B",
+      "core_id": "1023",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ESANN",
+      "title": "European Symposium on Artificial Neural Networks",
+      "rank": "B",
+      "core_id": "512",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ESWC",
+      "title": "Extended Semantic Web Conference (was European Semantic Web Conference)",
+      "rank": "B",
+      "core_id": "2021",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ETRA",
+      "title": "Eye Tracking Research and Applications",
+      "rank": "B",
+      "core_id": "2263",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EUROGP",
+      "title": "European Conference on Genetic Programming",
+      "rank": "B",
+      "core_id": "481",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "EWSN",
+      "title": "International Conference on Embedded Wireless Systems and Networks (wasEuropean Conference on Wireless Sensor Networks)",
+      "rank": "B",
+      "core_id": "497",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EuroPar",
+      "title": "International European Conference on Parallel and Distributed Computing (was International Conference on Parallel Processing)",
+      "rank": "B",
+      "core_id": "2022",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EuroSPI",
+      "title": "European SPI",
+      "rank": "B",
+      "core_id": "510",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EuroVis",
+      "title": "Eurographics/IEEE Symposium on Visualization",
+      "rank": "B",
+      "core_id": "462",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "EvoApplications",
+      "title": "International Conference on Applications of Evolutionary Computation",
+      "rank": "B",
+      "core_id": "2218",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "EvoCOP",
+      "title": "European Conference on Evolutionary Computation in Combinatorial Optimisation",
+      "rank": "B",
+      "core_id": "2195",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "FASE",
+      "title": "Fundamental Approaches to Software Engineering",
+      "rank": "B",
+      "core_id": "554",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FCCM",
+      "title": "IEEE Symposium on Field Programmable Custom Computing Machines",
+      "rank": "B",
+      "core_id": "2026",
+      "primary_for": "CSE",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FCT",
+      "title": "International Symposium on Fundamentals of Computation Theory",
+      "rank": "B",
+      "core_id": "1383",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FG",
+      "title": "IEEE International Conference on Automatic Face and Gesture Recognition",
+      "rank": "B",
+      "core_id": "629",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FMCAD",
+      "title": "Formal Methods in Computer-Aided Design",
+      "rank": "B",
+      "core_id": "2196",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FOIS",
+      "title": "International Conference on Formal Ontology in Information Systems",
+      "rank": "B",
+      "core_id": "1033",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "FSCD",
+      "title": "International Conference on Formal Structures for Computation and Deduction",
+      "rank": "B",
+      "core_id": "2290",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "FUZZ-IEEE",
+      "title": "IEEE International Conference on Fuzzy Systems",
+      "rank": "B",
+      "core_id": "649",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "GI",
+      "title": "Graphics Interface",
+      "rank": "B",
+      "core_id": "573",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "GLOBECOM",
+      "title": "IEEE Global Telecommunications Conference",
+      "rank": "B",
+      "core_id": "2030",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "GPCE",
+      "title": "International Conference on Generative Programming and Component Engineering",
+      "rank": "B",
+      "core_id": "1039",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "Group",
+      "title": "ACM Special Interest Group on Supporting Group Work (was SIGGRoup)",
+      "rank": "B",
+      "core_id": "57",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "HAI",
+      "title": "Human-Agent Interaction",
+      "rank": "B",
+      "core_id": "2215",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "HCOMP",
+      "title": "AAAI Conference on Human Computation and Crowdsourcing",
+      "rank": "B",
+      "core_id": "2264",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "I3DG",
+      "title": "ACM-SIGRAPH Interactive 3D Graphics and Games",
+      "rank": "B",
+      "core_id": "85",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICAART",
+      "title": "International Conference on Agents and Artificial Intelligence",
+      "rank": "B",
+      "core_id": "902",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICALT",
+      "title": "IEEE International Conference on Advanced Learning Technologies",
+      "rank": "B",
+      "core_id": "628",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICASSP",
+      "title": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "rank": "B",
+      "core_id": "2042",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICCCI",
+      "title": "International Conference on Computational Collective Intelligence",
+      "rank": "B",
+      "core_id": "942",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICCCN",
+      "title": "International Conference on Computer Communication and Networks",
+      "rank": "B",
+      "core_id": "2038",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICECCS",
+      "title": "IEEE International Conference on Engineering of Complex Computer Systems",
+      "rank": "B",
+      "core_id": "646",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICFHR",
+      "title": "International Conference on Frontiers of Handwriting Recognition",
+      "rank": "B",
+      "core_id": "1035",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICGT",
+      "title": "International Conference on Graph Transformations",
+      "rank": "B",
+      "core_id": "1042",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICIP",
+      "title": "IEEE International Conference on Image Processing",
+      "rank": "B",
+      "core_id": "654",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICMI",
+      "title": "International Conference on Multimodal Interaction (was International Conference on Multimodal Interfaces)",
+      "rank": "B",
+      "core_id": "1144",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICMR",
+      "title": "International Conference on Multimedia Retrieval (previously MIR)",
+      "rank": "B",
+      "core_id": "44",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICNP",
+      "title": "International Conference on Network Protocols",
+      "rank": "B",
+      "core_id": "1147",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICONIP",
+      "title": "International Conference on Neural Information Processing",
+      "rank": "B",
+      "core_id": "1152",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICPADS",
+      "title": "International Conference on Parallel and Distributed Systems",
+      "rank": "B",
+      "core_id": "1164",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICPE",
+      "title": "ACM/SPEC International Conference on Performance Engineering",
+      "rank": "B",
+      "core_id": "2278",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICPM",
+      "title": "International Conference on Process Mining",
+      "rank": "B",
+      "core_id": "2307",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICPP",
+      "title": "International Conference on Parallel Processing",
+      "rank": "B",
+      "core_id": "1167",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICPR",
+      "title": "International Conference on Pattern Recognition",
+      "rank": "B",
+      "core_id": "1169",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICSR",
+      "title": "International Conference on Software Reuse",
+      "rank": "B",
+      "core_id": "1220",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICSSP",
+      "title": "International Conference on Software and System Processes (was ICSP prior to 2011)",
+      "rank": "B",
+      "core_id": "1217",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ICTAI",
+      "title": "International Conference on Tools with Artificial Intelligence",
+      "rank": "B",
+      "core_id": "1251",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ICWE",
+      "title": "International Conference on Web Engineering",
+      "rank": "B",
+      "core_id": "1269",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IDA",
+      "title": "Intelligent Data Analysis",
+      "rank": "B",
+      "core_id": "845",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IDC",
+      "title": "Interaction Design and Children (ACM)",
+      "rank": "B",
+      "core_id": "851",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IE",
+      "title": "The International Conference on Intelligent Environments",
+      "rank": "B",
+      "core_id": "2179",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "IEEE CCNC",
+      "title": "IEEE Consumer Communications and Networking Conference",
+      "rank": "B",
+      "core_id": "616",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IEEE SSE",
+      "title": "IEEE International Conference on Software Services Engineering (previously IEEE International Conference on Services Computing SCC)",
+      "rank": "B",
+      "core_id": "674",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IEEE-IV",
+      "title": "Intelligent Vehicles Conference",
+      "rank": "B",
+      "core_id": "2062",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "IFIP SEC",
+      "title": "IFIP Information Security & Privacy Conference",
+      "rank": "B",
+      "core_id": "804",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IFM",
+      "title": "Integrated Formal Methods",
+      "rank": "B",
+      "core_id": "842",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IJCB",
+      "title": "International Joint Conference on Biometrics",
+      "rank": "B",
+      "core_id": "2305",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IJCNLP",
+      "title": "International Joint Conference on Natural Language Processing",
+      "rank": "B",
+      "core_id": "1317",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "IJCNN",
+      "title": "IEEE International Joint Conference on Neural Networks",
+      "rank": "B",
+      "core_id": "685",
+      "primary_for": "4611",
+      "is_aiml": true
+    },
+    {
+      "acronym": "ILP",
+      "title": "Inductive Logic Programming",
+      "rank": "B",
+      "core_id": "819",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IM",
+      "title": "IFIP/IEEE International Symposium on Integrated Management (even years sharing with NOMS)",
+      "rank": "B",
+      "core_id": "812",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "INLG",
+      "title": "International Natural Language Generation Conference",
+      "rank": "B",
+      "core_id": "1327",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "IPEC",
+      "title": "International Symposium on Parameterized and Exact Computation (was IWPEC pre 2004)",
+      "rank": "B",
+      "core_id": "1510",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISIT",
+      "title": "IEEE International Symposium on Information Theory",
+      "rank": "B",
+      "core_id": "699",
+      "primary_for": "46",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ISPASS",
+      "title": "IEEE International Symposium on Performance Analysis of Systems and Software",
+      "rank": "B",
+      "core_id": "705",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ITS",
+      "title": "International Conference on Intelligent Tutoring Systems",
+      "rank": "B",
+      "core_id": "1100",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ITW",
+      "title": "Information Theory Workshop",
+      "rank": "B",
+      "core_id": "830",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "ITiCSE",
+      "title": "Annual Conference on Innovation and Technology in Computer Science Education",
+      "rank": "B",
+      "core_id": "126",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IVA",
+      "title": "Intelligent Virtual Agents",
+      "rank": "B",
+      "core_id": "849",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "IWCMC",
+      "title": "ACM International Wireless Communications and Mobile Computing Conference",
+      "rank": "B",
+      "core_id": "34",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "IWQoS",
+      "title": "IEEE International Workshop on Quality of Service",
+      "rank": "B",
+      "core_id": "717",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "Interact",
+      "title": "IFIP TC13 Conference on Human-Computer Interaction",
+      "rank": "B",
+      "core_id": "807",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "K-CAP",
+      "title": "Knowledge capture",
+      "rank": "B",
+      "core_id": "1582",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "KES",
+      "title": "International Conference on Knowledge-Based and Intelligent Information and Engineering Systems",
+      "rank": "B",
+      "core_id": "1113",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "LATIN",
+      "title": "International Symposium on Latin American Theoretical Informatics",
+      "rank": "B",
+      "core_id": "1395",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "LCN",
+      "title": "IEEE Conference on Local Computer Networks",
+      "rank": "B",
+      "core_id": "607",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "LCTES",
+      "title": "ACM SIGPLAN Conference on Languages, Compilers and Tools for Embedded Systems",
+      "rank": "B",
+      "core_id": "49",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "LPAR",
+      "title": "Logic Programming and Automated Reasoning",
+      "rank": "B",
+      "core_id": "1596",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "LPNMR",
+      "title": "International Conference on Logic Programming and Non-monotonic Reasoning",
+      "rank": "B",
+      "core_id": "1120",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "LREC",
+      "title": "Language Resources and Evaluation Conference",
+      "rank": "B",
+      "core_id": "2092",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "MASCOTS",
+      "title": "Symposium Model Analysis and Simulation of Computer and Telecommunications Systems",
+      "rank": "B",
+      "core_id": "1771",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MASS",
+      "title": "IEEE International Conference on Mobile Ad-hoc and Sensor Systems",
+      "rank": "B",
+      "core_id": "663",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MDAI",
+      "title": "International Conference on Modelling Decisions for Artificial Intelligence",
+      "rank": "B",
+      "core_id": "1140",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "MDM",
+      "title": "International Conference on Mobile Data Management",
+      "rank": "B",
+      "core_id": "1133",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MFPS",
+      "title": "International Conference on Mathematical Foundations of Programming Semantics",
+      "rank": "B",
+      "core_id": "2293",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MMM",
+      "title": "International Conference on Multimedia Modelling",
+      "rank": "B",
+      "core_id": "1143",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MPC",
+      "title": "Mathematics of Program Construction",
+      "rank": "B",
+      "core_id": "1605",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MUM",
+      "title": "Mobile and Ubiquitous Multimedia (ACM)",
+      "rank": "B",
+      "core_id": "1615",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "MobileHCI",
+      "title": "International Conference on Human-Computer Interaction with Mobile Devices and Services",
+      "rank": "B",
+      "core_id": "1054",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NCA",
+      "title": "IEEE International Symposium on Network Computing and Applications",
+      "rank": "B",
+      "core_id": "702",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NOMS",
+      "title": "IEEE Network Operations and Management Symposium",
+      "rank": "B",
+      "core_id": "723",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NOSSDAV",
+      "title": "Network and Operating System Support for Digital Audio and Video",
+      "rank": "B",
+      "core_id": "1638",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NSS",
+      "title": "International Conference on network and System Security",
+      "rank": "B",
+      "core_id": "1146",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "NetSoft",
+      "title": "International Conference on Network Softwarization",
+      "rank": "B",
+      "core_id": "2245",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "Networking",
+      "title": "IFIP International Conference on Networking",
+      "rank": "B",
+      "core_id": "806",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "OPODIS",
+      "title": "International Conference on Principles of Distributed Systems",
+      "rank": "B",
+      "core_id": "1177",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PACT",
+      "title": "International Conference on Parallel Architecture and Compilation Techniques",
+      "rank": "B",
+      "core_id": "1165",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PADS",
+      "title": "ACM SIGSIM Conference on Principles of Advanced Discrete Simulation (was Parallel and Distributed Simulation)",
+      "rank": "B",
+      "core_id": "78",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PAKDD",
+      "title": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+      "rank": "B",
+      "core_id": "1667",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PAM",
+      "title": "Passive and Active Measurement Conference",
+      "rank": "B",
+      "core_id": "1678",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PIMRC",
+      "title": "IEEE International Symposium on Personal and Indoor Mobile Radio Conference",
+      "rank": "B",
+      "core_id": "706",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PKC",
+      "title": "International Conference on Practice and Theory in Public Key Cryptography",
+      "rank": "B",
+      "core_id": "1279",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PPoPP",
+      "title": "Principles and Practice of Parallel Programming",
+      "rank": "B",
+      "core_id": "1691",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PRICAI",
+      "title": "Pacific Rim International Conference on Artificial Intelligence",
+      "rank": "B",
+      "core_id": "1661",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "PRIMA",
+      "title": "International Conference on Principles of Practice in Multi-Agent Systems (prior to 2009 was Pacific Rim International Workshop on Multi-Agents)",
+      "rank": "B",
+      "core_id": "1663",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "PROFES",
+      "title": "Product Focused Software Process Improvement",
+      "rank": "B",
+      "core_id": "1696",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "PacificVis",
+      "title": "IEEE Pacific Visualization Symposium (was APVIS)",
+      "rank": "B",
+      "core_id": "724",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "Petri Nets",
+      "title": "International Conference on the Application and Theory of Petri Nets and Concurrency",
+      "rank": "B",
+      "core_id": "1237",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "QoMEX",
+      "title": "International Conference on Quality of Multimedia Experience",
+      "rank": "B",
+      "core_id": "2312",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RCIS",
+      "title": "International Conference on Research Challenges in Information Science",
+      "rank": "B",
+      "core_id": "1192",
+      "primary_for": "46",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RECOMB",
+      "title": "International Conference on Computational Molecular Biology",
+      "rank": "B",
+      "core_id": "950",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "REFSQ",
+      "title": "International Workshop on Requirements Engineering: Foundation for Software Quality",
+      "rank": "B",
+      "core_id": "1521",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RTCSA",
+      "title": "International Conference on Embedded and Real Time Computing Systems and Applications",
+      "rank": "B",
+      "core_id": "1186",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RV",
+      "title": "International Conference on Runtime Verification (was workshop pre 2010)",
+      "rank": "B",
+      "core_id": "1932",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "RuleML+RR",
+      "title": "International Joint Conference on Rules and Reasoning",
+      "rank": "B",
+      "core_id": "2216",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "SAC",
+      "title": "Selected Areas in Cryptography",
+      "rank": "B",
+      "core_id": "138",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SAFECOMP",
+      "title": "International Conference on Computer Safety, Reliability and Security",
+      "rank": "B",
+      "core_id": "961",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SAGT",
+      "title": "International Symposium on Algorithmic Game Theory",
+      "rank": "B",
+      "core_id": "1348",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SAS",
+      "title": "Static Analysis Symposium",
+      "rank": "B",
+      "core_id": "1763",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SCA",
+      "title": "ACM SIGGRAPH/Eurographics Symposium on Computer Animation",
+      "rank": "B",
+      "core_id": "42",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SEA",
+      "title": "International Symposium on Experimental Algorithms",
+      "rank": "B",
+      "core_id": "1378",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SEAA",
+      "title": "Euromicro Conference on Software Engineering and Advanced Applications",
+      "rank": "B",
+      "core_id": "464",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SECON",
+      "title": "IEEE International Conference on Sensing, Communication and Networking",
+      "rank": "B",
+      "core_id": "610",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SEFM",
+      "title": "International Conference on Software Engineering and Formal Methods",
+      "rank": "B",
+      "core_id": "1211",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SERVICES",
+      "title": "IEEE Congress on Services",
+      "rank": "B",
+      "core_id": "615",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SGP",
+      "title": "Symposium on Geometry Processing",
+      "rank": "B",
+      "core_id": "1784",
+      "primary_for": "4607",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SIGdial",
+      "title": "Annual Meeting of the Special Interest Group on Discourse and Dialog",
+      "rank": "B",
+      "core_id": "1729",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "SIROCCO",
+      "title": "International Colloquium on Structural Information and Communication Complexity",
+      "rank": "B",
+      "core_id": "866",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SISAP",
+      "title": "International Conference on Similarity Search and Applications",
+      "rank": "B",
+      "core_id": "2240",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SLE",
+      "title": "International Conference on Software Language Engineering",
+      "rank": "B",
+      "core_id": "1215",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SMC",
+      "title": "IEEE Conference on Systems, Man and Cybernetics",
+      "rank": "B",
+      "core_id": "611",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SOFSEM",
+      "title": "Current Trends in Theory and Practice of Computer Science",
+      "rank": "B",
+      "core_id": "407",
+      "primary_for": "46",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SOUPS",
+      "title": "Symposium On Usable Privacy and Security",
+      "rank": "B",
+      "core_id": "2167",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SPAA",
+      "title": "Symposium on Parallelism in Algorithms and Architectures",
+      "rank": "B",
+      "core_id": "1790",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SPLC",
+      "title": "Software Product Lines Conference",
+      "rank": "B",
+      "core_id": "2282",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SRDS",
+      "title": "Symposium on Reliable Distributed Systems",
+      "rank": "B",
+      "core_id": "1792",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SSBSE",
+      "title": "International Symposium on Search Based Software Engineering",
+      "rank": "B",
+      "core_id": "2283",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SSDBM",
+      "title": "International Conference on Scientific and Statistical Data Base Management",
+      "rank": "B",
+      "core_id": "1197",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SSPR",
+      "title": "Structural and Syntactical Pattern Recognition",
+      "rank": "B",
+      "core_id": "1766",
+      "primary_for": "4603",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SSTD",
+      "title": "International Symposium on Spatial and Temporal Databases",
+      "rank": "B",
+      "core_id": "1416",
+      "primary_for": "4601",
+      "is_aiml": false
+    },
+    {
+      "acronym": "SoCS",
+      "title": "The Symposium of Combinatorial Search",
+      "rank": "B",
+      "core_id": "2212",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "TABLEAUX",
+      "title": "International Conference on Theorem Proving with Analytic Tableaux and Related Methods",
+      "rank": "B",
+      "core_id": "1246",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TEI",
+      "title": "Tangible, Embedded, and Embodied Interaction",
+      "rank": "B",
+      "core_id": "1798",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TPDL",
+      "title": "International Conference on Theory and Practice of Digital Libraries (was ECDL until 2010)",
+      "rank": "B",
+      "core_id": "2013",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TechDebt",
+      "title": "International Conference on Technical Debt",
+      "rank": "B",
+      "core_id": "2288",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TrustBus",
+      "title": "International Conference on Trust, Privacy and Security in Digital Business",
+      "rank": "B",
+      "core_id": "1253",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "TrustCom",
+      "title": "International Conference on Trust, Security and Privacy in Computing and Communications",
+      "rank": "B",
+      "core_id": "790",
+      "primary_for": "4604",
+      "is_aiml": false
+    },
+    {
+      "acronym": "UMAP",
+      "title": "International Conference on User Modelling, Adaptation, and Personalization (was AH and UM)",
+      "rank": "B",
+      "core_id": "1259",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VEE",
+      "title": "International Conference on Virtual Execution Environments",
+      "rank": "B",
+      "core_id": "1262",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VISSOFT",
+      "title": "IEEE International Working Conference on Software Visualisation",
+      "rank": "B",
+      "core_id": "720",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VL/HCC",
+      "title": "IEEE Symposium on Visual Languages and Human-Centric Computing (was VL)",
+      "rank": "B",
+      "core_id": "752",
+      "primary_for": "4608",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VMCAI",
+      "title": "Verification, Model Checking and Abstract Interpretation",
+      "rank": "B",
+      "core_id": "1847",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "VTC",
+      "title": "IEEE Vehicular Technology Conference",
+      "rank": "B",
+      "core_id": "757",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WADS",
+      "title": "Algorithms and Data Structures Symposium (was Workshop on Algorithms and Data Structures)",
+      "rank": "B",
+      "core_id": "108",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WALCOM",
+      "title": "International Conference and Workshops on Algorithms and Computation",
+      "rank": "B",
+      "core_id": "1448",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WAOA",
+      "title": "Workshop on Approximation and Online Algorithms",
+      "rank": "B",
+      "core_id": "1879",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WCNC",
+      "title": "IEEE Wireless Communications and Networking Conference",
+      "rank": "B",
+      "core_id": "760",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WG",
+      "title": "International Workshop on Graph-Theoretic Concepts in Computer Science",
+      "rank": "B",
+      "core_id": "1484",
+      "primary_for": "4613",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WI",
+      "title": "IEEE/WIC/ACM International Conference on Web Intelligence (previously joint with Intelligent Agent Technology WI-IAT)",
+      "rank": "B",
+      "core_id": "794",
+      "primary_for": "4602",
+      "is_aiml": true
+    },
+    {
+      "acronym": "WISE",
+      "title": "International Conference on Web Information Systems Engineering",
+      "rank": "B",
+      "core_id": "1271",
+      "primary_for": "4605",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WiMob",
+      "title": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications",
+      "rank": "B",
+      "core_id": "679",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WiOpt",
+      "title": "International Symposium on Modelling and Optimization in Mobile, Ad Hoc, and Wireless Networks",
+      "rank": "B",
+      "core_id": "1401",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "WoWMoM",
+      "title": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
+      "rank": "B",
+      "core_id": "691",
+      "primary_for": "4606",
+      "is_aiml": false
+    },
+    {
+      "acronym": "XP",
+      "title": "Conference on Agile Software Development",
+      "rank": "B",
+      "core_id": "355",
+      "primary_for": "4612",
+      "is_aiml": false
+    },
+    {
+      "acronym": "e-Science",
+      "title": "IEEE International Conference on e-Science and Grid Computing",
+      "rank": "B",
+      "core_id": "648",
+      "primary_for": "4606",
+      "is_aiml": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+HALBench data
+Copyright (c) 2026 The HALBench authors
+
+The questions, reference answers, reference tables and other files under
+data/, refs/ and reproduction/ are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the license and
+indicate whether changes were made.
+
+Third-party content. Document ids, titles, author names, affiliations and
+other bibliographic metadata come from the HAL open archive
+(https://hal.science), which distributes its metadata under CC0 1.0. Conference
+ranks in refs/ come from the CORE2023 conference ranking
+(https://portal.core.edu.au/conf-ranks/) and remain subject to its terms.
