@@ -21,6 +21,7 @@ dependencies = [
 ]
 
 [project.urls]
+Paper = "https://arxiv.org/abs/2612.34938"
 Repository = "https://github.com/zhngstl/halbench"
 
 [project.scripts]

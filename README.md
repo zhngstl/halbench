@@ -1,5 +1,6 @@
 # HALBench: Evaluating Agents on a French Live Scholarly API
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.34938-b31b1b.svg)](https://arxiv.org/abs/2612.34938)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)
